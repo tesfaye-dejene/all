@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html >
+    <head>
+    <title>objects</title>
+        <style>
+        
+        </style>
+    </head>
+<body>
+   
+        
+       <script>
+
+        /*
+        const product ={
+            name:'socks',  //property
+            price:1090
+        };
+        console.log( typeof product);
+       console.log(product.name);
+        console.log(product.price);
+
+        product.name = 'shoes'; //update the value of name property
+        console.log(product.name);
+
+       // delete product.name;
+        console.log(product);
+
+        */
+
+     /*  const product2={
+        name:'shirt',
+        ['delivary-time']:'1 days',
+        rating:{
+            rate:4.5,
+            count:100
+        },
+        fun: function function1(){
+            console.log('this is a function');  
+        }
+       }
+       console.log(product2);
+       console.log(product2.name);
+       console.log(product2['name']);
+       console.log(product2['delivary-time']);
+       console.log(product2.rating.rate);
+       console.log(product2.rating.count);
+       console.log(JSON.stringify(product2));
+       const jsonstring=JSON.stringify(product2);
+       console.log(JSON.parse(jsonstring));
+ 
+       product2.fun();
+       */
+      console.log('hello'.length);
+      console.log('hello'.toUpperCase());
+
+      const object=
+      {
+        
+        massage:'hello'
+
+    
+    };
+    const object2=object;
+    object.massage='hi';
+    console.log(object);
+    console.log(object2);
+
+
+    const object3={
+        massage:'hello'
+    };
+    console.log(object3===object); // false, because they are different object references
+
+    const object4={
+        massage:'hello',
+        price:99
+    };
+    console.log(object3===object4); // false, because they are different object references
+   //const message=object4.massage='hi';
+   const {massage,price}=object4;
+    console.log(massage);
+    console.log(price);
+
+    const object5={
+       // message:message
+       massage,
+       //method: function function1(){
+       // console.log(' method');
+      // }
+       method(){
+        console.log('method');
+       }
+
+    };
+
+    console.log(object5);
+    object5.method();
+
+       </script>
+
+</body>
+  
+</html>

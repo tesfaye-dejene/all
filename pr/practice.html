@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html >
+    <head>
+    <title>cart quantity</title>
+        <style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #e9d5d5;
+    padding-top: 50px;
+  }
+
+  h1 {
+    color: #333;
+    margin-bottom: 30px;
+  }
+
+  button {
+    background-color: #1df3e8;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+  }
+
+  button:active {
+    transform: scale(0.98);
+  }
+
+  button:last-child {
+    background-color: #f44336;
+  }
+
+  button:last-child:hover {
+    background-color: #d32f2f;
+  }
+</style>
+
+    </head>
+<body>
+
+
+    <h1>cart quantity</h1>
+   
+        <button onclick="
+            console.log(`cart quantity : ${cartQuantity}`);
+            
+            ">show quantity</button>
+        <button onclick="
+            cartQuantity +=1;
+            console.log(`cart quantity : ${cartQuantity}`);
+        ">add to cart</button>
+        <button onclick="
+          cartQuantity+=2;
+          console.log(`cart quantity : ${cartQuantity}`);
+        
+        ">+2</button>
+        <button onclick="
+          cartQuantity+=3;
+          console.log(`cart quantity : ${cartQuantity}`);
+        
+        ">+3</button>
+        <button onclick="
+            cartQuantity=0;
+            console.log('cart was reset');
+            console.log(`cart quantity : ${cartQuantity}`);
+        
+        ">Reset cart</button>
+
+
+       <script>
+        let cartQuantity = 0;
+
+       </script>
+
+</body>
+
+</html>

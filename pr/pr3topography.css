@@ -1,0 +1,53 @@
+body{
+    padding: 10%;
+    font-size: 2rem;
+        background-color: rgb(236, 240, 235);
+        border-radius: 10px ;
+        border-color: black;
+        border-style: solid;
+        margin: 10px;
+}
+
+input,button{
+   font:inherit;
+}
+
+
+p{
+    text-decoration: none;
+    text-transform: capitalize;
+    text-indent: 2em;
+    text-align: justify;
+    line-height: 2rem;
+    background-color: aquamarine;
+    font-style: oblique;
+    font-weight: bold;
+
+}
+
+a{
+    text-decoration: underline;
+    text-transform: lowercase;
+    text-align: center;
+    background-color: rgb(226, 99, 120);
+    color: rgb(24, 44, 231);
+    cursor: pointer;
+    content: "link";
+
+}
+
+a:visited{
+    color: rgb(38, 14, 61);
+}
+
+a:hover,a:focus{
+    color: rgb(226, 99, 177);
+    background-color: rgb(24, 231, 86);
+    opacity: 1;
+}
+
+
+a:active{
+    color: rgb(169, 231, 24);
+    background-color: rgb(49, 7, 59);
+}   

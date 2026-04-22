@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+.admin-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: gold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1f1f1f;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: gold;
+    color: black;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+}
+
+tr:hover {
+    background: #2c2c2c;
+}
+
+@media(max-width:768px){
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        background: #1f1f1f;
+        padding: 10px;
+        border-radius: 6px;
+    }
+
+    th {
+        display: none;
+    }
+
+    td {
+        padding: 8px;
+        border: none;
+        position: relative;
+    }
+
+    td:before {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    td:nth-of-type(1):before { content: "ID"; }
+    td:nth-of-type(2):before { content: "Name"; }
+    td:nth-of-type(3):before { content: "Phone"; }
+    td:nth-of-type(4):before { content: "Service"; }
+    td:nth-of-type(5):before { content: "Date"; }
+}
